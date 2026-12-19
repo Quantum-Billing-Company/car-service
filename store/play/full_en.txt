@@ -1,0 +1,58 @@
+Quantum Car Service is a free point of sale and job card app for car service centres, oil change and quick lube shops, and workshops. It works fully offline: job cards, customers, vehicles and the price list stay in a database on your phone, tablet or PC, and one workshop PC can serve all your devices on the Wi-Fi. Arabic and English, for the screens and for every printout.
+
+JOB CARDS
+• A job number and barcode for every car taken in
+• Received, in progress, ready, on the way to the customer and handed over, with late and express jobs first
+• The odometer recorded at check-in, the customer's request and the bay
+• A multi-point inspection: oil, coolant, brakes, tyres, battery, lights and more
+• Take what is still due and hand the car over in one step
+
+VEHICLES
+• Saudi plates in Arabic and Latin letters, drawn like the real plate; any other plate as written
+• Make, model, year, colour, VIN, fuel, vehicle class and the oil it takes
+• The service history of each car with its odometer readings
+• The next service by distance and date, worked out from the services done
+• A list of cars due for service, with a WhatsApp reminder to the owner
+
+SERVICES AND PARTS
+• Oil change, engine flush, coolant, transmission and brake fluid, filters, brakes, alignment, AC, diagnosis, car wash and more
+• Labour priced for a car, an SUV, a pickup or van and a truck or bus
+• Parts and fluids in stock: engine oil by the litre, filters, brake pads, batteries
+• A sample price list to start with, in Arabic or English
+
+PRINTING
+• 80 mm or 58 mm thermal receipts with the logo, the plate and the odometer
+• A service sticker with the next service, on a roll or on labels
+• A4 job cards to sign, A4 tax invoices and customer statements
+• Direct printing to a network receipt printer, with the cash drawer
+
+BOOKINGS, PICKUP AND DELIVERY
+• Book a service, collect the car from the customer or return it, by staff member and time
+• Open the job card from the booking
+• WhatsApp confirmations and reminders
+
+CUSTOMERS
+• Find a customer by phone or plate; companies and fleets with CR and VAT number
+• Prepaid credit with bonus top-ups, and pay job cards from it
+• WhatsApp messages when the car is received or ready
+
+SEVERAL DEVICES
+• Turn on the workshop server on the Windows PC
+• The counter, the advisors' tablets and the drivers' phones connect by scanning a code
+
+STAFF
+• Managers, service advisors, technicians, cashiers and drivers, with hours, salary and commission
+
+SAUDI ARABIA (ZATCA)
+• Tax invoices with the QR code
+• Phase 2 (Fatoora): sign and report each invoice, and a credit note when one is voided
+
+REPORTS
+• Job cards, labour and parts, vehicles, bookings, staff, customers, sales, tax, expenses, purchases, balances and parts stock, with PDF export
+
+ALSO
+• Purchases from suppliers and expenses
+• Backup and restore of the whole database to one file
+• No account, no ads, no tracking
+
+Need branches, accounting or more users? See Quantum Billing, from the same team.
